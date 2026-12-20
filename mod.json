@@ -1,0 +1,11 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "fadingxy.autodeco",
+	"name": "Auto Deco",
+	"version": "v1.0.0",
+	"developer": "FadingXY",
+	"description": "Auto decorates your level with AI or keyword styles."
+}
